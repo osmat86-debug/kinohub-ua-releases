@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
-  "apk_url": "https://github.com/osmat86-debug/kinohub-ua-releases/raw/main/KinoHub-UA-v2.0.0-universal.apk",
-  "notes": "KinoHub UA v2.0.0:\n• Повний функціонал оригінальної Lampa (повне меню налаштувань, нативна активація всіх 196 плагінів)\n• Салатово-зелено-фіолетова палітра Obsidian Glass без щита\n• Вбудований Магазин UA з Google Диску\n• Автоматична перевірка оновлень у додатку"
+  "version": "2.1.0",
+  "apk_url": "https://github.com/osmat86-debug/kinohub-ua-releases/raw/main/KinoHub-UA-v2.1.0-universal.apk",
+  "notes": "KinoHub UA v2.1.0:\n• Підключено офіційний сервер lampa.mx — усі картки фільмів/серіалів та постери на Головній вантажаться миттєво\n• Виправлено встановлення плагінів через Lampa.Plugins.add() — тепер плагіни одразу зʼявляються у «Розширення -> Встановлені в памʼять» та працюють\n• Салатово-зелено-фіолетова тема KinoHub UA + 196 плагінів з Google Диску"
 }
