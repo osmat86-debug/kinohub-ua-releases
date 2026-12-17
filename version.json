@@ -1,5 +1,5 @@
 {
-  "version": "2.1.1",
-  "apk_url": "https://github.com/osmat86-debug/kinohub-ua-releases/raw/main/KinoHub-UA-v2.1.1-universal.apk",
-  "notes": "KinoHub UA v2.1.1:\n• Виправлено порожню «Головну - TMDB» в Україні: автоматично вимкнено заблокований проксі CUB (proxy_tmdb = false), тож усі картки фільмів/серіалів та постери вантажаться напряму з TMDB"
+  "version": "2.1.2",
+  "apk_url": "https://github.com/osmat86-debug/kinohub-ua-releases/raw/main/KinoHub-UA-v2.1.2-universal.apk",
+  "notes": "KinoHub UA v2.1.2:\n• Сервер за замовчуванням http://lampa.mx як в оригінальному додатку Lampa\n• Додано пункт «Сервер» у головному меню та налаштуваннях для ручного введення будь-якої адреси сервера\n• Прямий TMDB для України (proxy_tmdb = false) та 196 плагінів з Google Диску"
 }
