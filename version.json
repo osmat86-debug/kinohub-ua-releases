@@ -1,5 +1,5 @@
 {
-  "version": "2.1.2",
-  "apk_url": "https://github.com/osmat86-debug/kinohub-ua-releases/raw/main/KinoHub-UA-v2.1.2-universal.apk",
-  "notes": "KinoHub UA v2.1.2:\n• Сервер за замовчуванням http://lampa.mx як в оригінальному додатку Lampa\n• Додано пункт «Сервер» у головному меню та налаштуваннях для ручного введення будь-якої адреси сервера\n• Прямий TMDB для України (proxy_tmdb = false) та 196 плагінів з Google Диску"
+  "version": "2.2.0",
+  "apk_url": "https://github.com/osmat86-debug/kinohub-ua-releases/raw/main/KinoHub-UA-v2.2.0-universal.apk",
+  "notes": "KinoHub UA v2.2.0:\n• Нова фірмова іконка у стилі YouTube у фіолетово-салатових кольорах\n• Повністю прибрано штатне лого та заставку Lampa — замість них фірмова заставка та логотип KinoHub UA\n• Фірмова фіолетово-салатова стилізація нижнього меню, кнопок, карток та балансерів\n• Зручні категорії в каталозі плагінів (Онлайн, Торренти, IPTV і ТБ, Трейлери, Інтерфейс, Каталоги, Субтитри, Утиліти, Встановлені)"
 }
